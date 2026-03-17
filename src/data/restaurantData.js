@@ -1,0 +1,62 @@
+export const restaurantDatabase = [
+  {
+    id: 1,
+    name: 'Nomad',
+    city: 'Marrakech',
+    cuisine: 'Moroccan Fusion',
+    image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop',
+    priceLevel: 4,
+    avgPrice: 85,
+    rating: 4.8,
+    reviews: 1247,
+    description: 'Award-winning restaurant blending traditional Moroccan flavors with modern techniques.',
+    specialty: 'Tagine & Couscous',
+    features: ['Fine Dining', 'Wine List', 'Outdoor Seating', 'Live Music'],
+    featured: true
+  },
+  {
+    id: 2,
+    name: 'Café Clock',
+    city: 'Marrakech',
+    cuisine: 'Moroccan',
+    image: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=400&h=300&fit=crop',
+    priceLevel: 3,
+    avgPrice: 45,
+    rating: 4.6,
+    reviews: 892,
+    description: 'Authentic Moroccan cuisine in a stunning riad setting with traditional decor.',
+    specialty: 'Pastilla & Harira',
+    features: ['Traditional', 'Rooftop Terrace', 'Cultural Shows', 'Vegetarian Options'],
+    featured: true
+  },
+  {
+    id: 4,
+    name: 'Dar Moha',
+    city: 'Marrakech',
+    cuisine: 'Moroccan',
+    image: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?w=400&h=300&fit=crop',
+    priceLevel: 5,
+    avgPrice: 150,
+    rating: 4.9,
+    reviews: 756,
+    description: 'Michelin-starred restaurant offering exceptional Moroccan gastronomy.',
+    specialty: 'Modern Moroccan',
+    features: ['Michelin Star', "Chef's Table", 'Wine Cellar', 'Personalized Service'],
+    featured: true
+  },
+  {
+    id: 6,
+    name: 'Villa Terrace',
+    city: 'Essaouira',
+    cuisine: 'Seafood',
+    image: 'https://images.unsplash.com/photo-1551218377-a0a8b6e1c2b8?w=400&h=300&fit=crop',
+    priceLevel: 3,
+    avgPrice: 55,
+    rating: 4.5,
+    reviews: 567,
+    description: 'Fresh seafood restaurant overlooking the Atlantic Ocean.',
+    specialty: 'Fresh Fish',
+    features: ['Ocean View', 'Fresh Seafood', 'Sunset Dining', 'Beach Access'],
+    featured: true
+  }
+];

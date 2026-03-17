@@ -1,0 +1,111 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.status {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #667eea;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status {
+  background: #667eea;
+}
+
+.card .status {
+  background: #667eea;
+}
+
+.matchName {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+  margin-top: 5px;
+}
+
+.teams {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 20px 0;
+  gap: 10px;
+}
+
+.team {
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #333;
+  padding: 10px 8px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  min-height: 45px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.teamName {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.score {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #667eea;
+}
+
+.vs {
+  font-weight: bold;
+  color: #667eea;
+  font-size: 0.85rem;
+  padding: 0 5px;
+}
+
+.details {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid #eee;
+}
+
+.details p {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.details strong {
+  color: #333;
+  display: inline-block;
+  min-width: 80px;
+}
+
+.result {
+  color: #667eea !important;
+  font-style: italic;
+}
